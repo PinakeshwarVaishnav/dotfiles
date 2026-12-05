@@ -58,10 +58,8 @@
   // Typography & Readability
   // ------------------------------------------------------------
 
-  "ui_font_size": 20,
-  "buffer_font_size": 20,
-  "agent_buffer_font_size": 20,
-  "git_commit_buffer_font_size": 20,
+  "ui_font_size": 16,
+  "buffer_font_size": 16,
   "buffer_font_weight": 500, // Balanced weight for crisp rendering on dark backgrounds
   "buffer_line_height": "comfortable",
   "buffer_font_family": ".ZedMono",
@@ -125,8 +123,8 @@
   // Terminal
   // ------------------------------------------------------------
 
-"terminal": {
-    "font_size": 20,
+  "terminal": {
+    "font_size": 16,
     "font_family": ".ZedMono",
     "font_features": {
       "calt": false
